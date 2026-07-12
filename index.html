@@ -206,3 +206,371 @@
   }
   .format-card{
     background: var(--card);
+    border-radius: var(--radius);
+    padding: 36px 34px;
+    transition: background 0.5s ease;
+  }
+  .format-card:hover{ background: var(--card-hover); }
+  .format-card.with-media{
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .format-card.with-media img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  .format-card.with-media .format-body{ padding: 30px 32px 34px; }
+  .format-name{ font-size: 23px; margin-bottom: 6px; }
+  .format-desc{ font-size: 15px; color: var(--stone); margin-bottom: 18px; }
+  .hooks{ border-top: 1px solid var(--hairline); padding-top: 16px; }
+  .hook{
+    font-size: 14.5px;
+    color: var(--ink);
+    padding: 8px 0;
+    display: flex;
+    gap: 10px;
+  }
+  .hook .dot{
+    flex-shrink: 0;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    margin-top: 8px;
+  }
+
+  /* ---------- GROWTH PATHS ---------- */
+  .growth-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .growth-card{
+    background: var(--linen);
+    border-radius: var(--radius);
+    padding: 34px 32px;
+    transition: background 0.5s ease;
+  }
+  .growth-card:hover{ background: var(--card-hover); }
+  .growth-num{
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .growth-title{ font-size: 21px; margin-bottom: 10px; }
+  .growth-desc{ font-size: 14.5px; color: var(--stone); }
+
+  footer{
+    text-align: center;
+    padding: 60px 0 90px;
+  }
+  footer .eyebrow{ opacity: 0.7; }
+
+  @media (max-width: 720px){
+    .palette-grid{ grid-template-columns: repeat(2, 1fr); }
+    .formats-grid{ grid-template-columns: 1fr; }
+    .growth-grid{ grid-template-columns: 1fr; }
+    .card{ padding: 32px 26px; }
+    section{ padding: 60px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <img src="" data-var="IMG_LOGO" alt="TRINITY Concept">
+  <div class="hero-caption wrap">
+    <div class="eyebrow reveal">Библия визуального сериала</div>
+    <h1 class="reveal">Украшение рождается из путешествия задолго до того, как становится вещью</h1>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section class="tight">
+    <div class="card reveal from-left">
+      <div class="eyebrow">01 · Логлайн</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Дневник женщины, которая ищет</h2>
+      <p class="lead">TRINITY — документальный дневник женщины, которая путешествует по миру в поисках мест, людей и состояний. Каждая встреча постепенно превращается в украшение, а каждое украшение становится напоминанием о внутренней силе.</p>
+      <p>Это история о том, что человек способен сохранить внутри себя.</p>
+    </div>
+  </section>
+
+  <div class="motif reveal"><svg viewBox="0 0 100 100"><path d="M10 20 L50 20 L90 20 L50 80 Z"/><line x1="50" y1="20" x2="50" y2="80"/></svg></div>
+
+  <section class="tight">
+    <div class="card reveal from-right">
+      <div class="eyebrow">02 · О чём этот сериал</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Путь появляется раньше украшения</h2>
+      <p>Каждое кольцо, кулон или камень рождается из переживания, из встречи, из путешествия, из разговора, из страха, из любви. Украшение становится последней главой истории, которую зритель уже прожил вместе с героиней.</p>
+      <p>Поэтому желание обладать украшением рождается раньше момента продажи.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="card reveal from-left">
+      <div class="eyebrow">03 · Кто такая Тринити</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Ученица, за которой идёт зритель</h2>
+      <p>Тринити — человек, который продолжает искать, и именно поэтому зритель идёт за ней. Она задаёт вопросы чаще, чем отвечает. Слушает больше, чем говорит. Наблюдает больше, чем объясняет.</p>
+      <p>Рядом с ней всегда есть люди, которые знают больше неё — мастера, проводники, учителя. Она остаётся ученицей, и это делает её настоящей.</p>
+    </div>
+  </section>
+
+</div>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="bleed reveal">
+      <img src="" data-var="IMG_STAIRS" alt="Свет, движение, путь">
+    </div>
+    <div class="bleed-caption">Свет ведёт героиню вперёд — она ещё не знает, к чему приведёт эта лестница</div>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <section class="tight">
+    <div class="card reveal from-right">
+      <div class="eyebrow">04 · Главная идея</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Камень как памятью о моменте</h2>
+      <p>Каждое путешествие меняет человека. Каждая встреча оставляет след. Каждый камень становится памятью об этом моменте.</p>
+      <p>TRINITY помогает сохранить состояние, которое однажды уже удалось прожить.</p>
+    </div>
+  </section>
+
+  <div class="motif reveal"><svg viewBox="0 0 100 100"><path d="M10 20 L50 20 L90 20 L50 80 Z"/><line x1="50" y1="20" x2="50" y2="80"/></svg></div>
+
+  <section class="tight">
+    <div class="card reveal from-left">
+      <div class="eyebrow">05 · Почему зритель остаётся</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Ощущение личного дневника</h2>
+      <p>Сериал строится вокруг ощущения присутствия. Зритель чувствует, будто случайно нашёл чей-то личный дневник, и оказывается внутри этой истории.</p>
+      <p>Следующий выпуск хочется открыть ради продолжения этого ощущения.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="eyebrow">06 · Визуальный код</div>
+      <h2>Мы снимаем состояние</h2>
+    </div>
+    <div class="card reveal from-right">
+      <p class="lead">Основа визуального языка — воздух, тишина, натуральный свет, крупные планы, движение воды, ветер, фактура кожи, руки, детали камня, дыхание, долгие паузы.</p>
+      <p>Камни становятся единственными насыщенными цветовыми акцентами на фоне спокойной, приглушённой палитры.</p>
+      <div class="visual-code-media">
+        <img src="" data-var="IMG_SHELL" alt="Камень как единственный цветовой акцент">
+      </div>
+    </div>
+
+    <div class="palette-grid">
+      <div class="swatch reveal from-left" style="background:#FAF7F1;">
+        <div class="swatch-chip" style="background:#FAF7F1;"></div>
+        <div class="swatch-name">Тёплый белый</div>
+        <div class="swatch-hex">#FAF7F1</div>
+        <div class="swatch-note">Общий фон сериала — воздух, простор, ничего лишнего.</div>
+      </div>
+      <div class="swatch reveal from-left" style="background:#F3EDE0; transition-delay:0.08s;">
+        <div class="swatch-chip" style="background:#F3EDE0;"></div>
+        <div class="swatch-name">Молочный</div>
+        <div class="swatch-hex">#F3EDE0</div>
+        <div class="swatch-note">Поверхность карточек и пауз — мягкость без стерильности.</div>
+      </div>
+      <div class="swatch reveal from-left" style="background:#EFE7D8; transition-delay:0.16s;">
+        <div class="swatch-chip" style="background:#EFE7D8;"></div>
+        <div class="swatch-name">Лён</div>
+        <div class="swatch-hex">#EFE7D8</div>
+        <div class="swatch-note">Переходные плоскости — фактура ткани и бумаги дневника.</div>
+      </div>
+      <div class="swatch reveal from-right" style="background:#E4D9C6;">
+        <div class="swatch-chip" style="background:#E4D9C6;"></div>
+        <div class="swatch-name">Песок</div>
+        <div class="swatch-hex">#E4D9C6</div>
+        <div class="swatch-note">Территория путешествия — берег, пустыня, дорога.</div>
+      </div>
+      <div class="swatch reveal from-right" style="background:#F2E4CE; transition-delay:0.08s;">
+        <div class="swatch-chip" style="background:linear-gradient(135deg,#D9C4A2,#B8905A);"></div>
+        <div class="swatch-name">Золото</div>
+        <div class="swatch-hex">#B8905A</div>
+        <div class="swatch-note">Единственный яркий акцент — всегда привязан к камню.</div>
+      </div>
+      <div class="swatch reveal from-right" style="background:#EFE7D8; transition-delay:0.16s;">
+        <div class="swatch-chip" style="background:#2E2A22;"></div>
+        <div class="swatch-name">Графит</div>
+        <div class="swatch-hex">#2E2A22</div>
+        <div class="swatch-note">Текст и линии — тёплый тёмный, без технической черноты.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="motif reveal"><svg viewBox="0 0 100 100"><path d="M10 20 L50 20 L90 20 L50 80 Z"/><line x1="50" y1="20" x2="50" y2="80"/></svg></div>
+
+  <section class="tight">
+    <div class="card reveal from-left">
+      <div class="eyebrow">07 · Правила сериала</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Зритель собирает историю сам</h2>
+      <p>Каждый эпизод начинается уже внутри события — зритель сразу оказывается в происходящем и самостоятельно собирает историю. Финал каждой серии открывает следующий этап пути.</p>
+      <p>Во всех сериях повторяются узнаваемые элементы: одинаковая цветокоррекция, один музыкальный мотив, природные звуки, длинные паузы, дневниковый голос за кадром. Это делает сериал единым произведением.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="eyebrow">08 · Основные форматы</div>
+      <h2>Восемь постоянных рубрик сериала</h2>
+    </div>
+
+    <div class="formats-grid">
+
+      <div class="format-card reveal from-left">
+        <div class="format-name">История</div>
+        <div class="format-desc">Момент, который изменил героиню: архив, путешествие, случайная встреча.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Старое кольцо матери пятнадцать лет лежит в шкатулке, и однажды героиня решает узнать историю его камня.</div>
+          <div class="hook"><span class="dot"></span>Случайная находка на рынке в Марракеше меняет план всей поездки.</div>
+        </div>
+      </div>
+
+      <div class="format-card reveal from-right">
+        <div class="format-name">Экспедиция</div>
+        <div class="format-desc">Поездки, горы, океан, киты, дельфины, дорога. Зритель проживает путешествие вместе с героиней.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Лодка выходит в океан на рассвете, и киты подходят так близко, что слышно их дыхание.</div>
+          <div class="hook"><span class="dot"></span>Ночёвка в горах заканчивается разговором у костра, который героиня будет вспоминать годами.</div>
+        </div>
+      </div>
+
+      <div class="format-card reveal from-left">
+        <div class="format-name">Проводник</div>
+        <div class="format-desc">Люди, изменившие её жизнь: учителя, мастера, хранители традиций. Показаны через наблюдение.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Старый ювелир показывает, как он держит камень, прежде чем начать работу.</div>
+          <div class="hook"><span class="dot"></span>Хранительница традиции показывает узор, который передаётся в её семье три поколения.</div>
+        </div>
+      </div>
+
+      <div class="format-card reveal from-right">
+        <div class="format-name">Дневник</div>
+        <div class="format-desc">Самые личные мысли, ночные голосовые, тишина, ошибки, сомнения, без идеальной картинки.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Голосовое сообщение, записанное в три часа ночи, становится началом следующего эпизода.</div>
+          <div class="hook"><span class="dot"></span>Героиня признаётся в сомнениях перед важной встречей, и камера остаётся с ней в этой тишине.</div>
+        </div>
+      </div>
+
+      <div class="format-card reveal from-left">
+        <div class="format-name">Женщина</div>
+        <div class="format-desc">Истории настоящих женщин: почему именно этот камень, что изменилось после встречи с ним.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Женщина рассказывает, что купила украшение в день, когда решилась на важные перемены.</div>
+          <div class="hook"><span class="dot"></span>Дочь надевает кольцо матери в день своей свадьбы, и история продолжается в новом поколении.</div>
+        </div>
+      </div>
+
+      <div class="format-card with-media reveal from-right">
+        <img src="" data-var="IMG_BOX" alt="Рождение украшения">
+        <div class="format-body">
+          <div class="format-name">Рождение украшения</div>
+          <div class="format-desc">Путь от первого найденного минерала до готового изделия, показанный так же бережно, как духовная практика.</div>
+          <div class="hooks">
+            <div class="hook"><span class="dot"></span>Мастер поднимает необработанный камень к свету и находит линию будущей огранки.</div>
+            <div class="hook"><span class="dot"></span>Первый набросок эскиза превращается в готовое украшение за тридцать дней съёмок.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="format-card reveal from-left">
+        <div class="format-name">Архив</div>
+        <div class="format-desc">Старые фотографии, super 8, VHS, письма, карты, билеты, дневники — всё, что делает прошлое живым.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Фотография с путешествия многолетней давности становится референсом для нового кольца.</div>
+          <div class="hook"><span class="dot"></span>Билет на поезд, сохранённый двадцать лет, ложится в основу дизайна кулона.</div>
+        </div>
+      </div>
+
+      <div class="format-card reveal from-right">
+        <div class="format-name">Приглашение</div>
+        <div class="format-desc">Финал каждого этапа — приглашение продолжить путь за собой.</div>
+        <div class="hooks">
+          <div class="hook"><span class="dot"></span>Героиня приглашает зрителя присоединиться к следующей поездке по её маршруту.</div>
+          <div class="hook"><span class="dot"></span>Финал сезона открывает форму для личной встречи с командой.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="motif reveal"><svg viewBox="0 0 100 100"><path d="M10 20 L50 20 L90 20 L50 80 Z"/><line x1="50" y1="20" x2="50" y2="80"/></svg></div>
+
+  <section class="tight">
+    <div class="card reveal from-left">
+      <div class="eyebrow">09 · Почему это работает</div>
+      <h2 class="section-head" style="margin-bottom:16px;">Сначала чувство, потом вещь</h2>
+      <p>Сначала появляется чувство. Потом появляется история. И только после этого — украшение.</p>
+      <p>Украшение становится частью личной истории и превращается в воспоминание, а воспоминания люди ценят гораздо сильнее, чем вещи.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="eyebrow">10 · Пути развития бренда</div>
+      <h2>От истории к продукту</h2>
+    </div>
+    <div class="growth-grid">
+      <div class="growth-card reveal from-left">
+        <div class="growth-num">I</div>
+        <div class="growth-title">Коллекции украшений</div>
+        <div class="growth-desc">Капсульная коллекция выходит вслед за сезоном сериала. Каждая вещь имеет собственную главу и продаётся вместе с этой историей.</div>
+      </div>
+      <div class="growth-card reveal from-right">
+        <div class="growth-num">II</div>
+        <div class="growth-title">Ретритные путешествия</div>
+        <div class="growth-desc">Небольшие группы отправляются по тем же маршрутам, что и героиня, и получают личный опыт вместо просмотра со стороны.</div>
+      </div>
+      <div class="growth-card reveal from-left">
+        <div class="growth-num">III</div>
+        <div class="growth-title">Бесплатные продукты и воронки</div>
+        <div class="growth-desc">Дневник героини в формате рассылки, гид по камням и их значению, аудио перед сном с её голосом — точки входа в мир бренда без стоимости для зрителя.</div>
+      </div>
+      <div class="growth-card reveal from-right">
+        <div class="growth-num">IV</div>
+        <div class="growth-title">Закрытое сообщество</div>
+        <div class="growth-desc">Клуб для тех, кто прошёл путь вместе с сериалом, с ранним доступом к следующим сезонам и капсульным коллекциям.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="eyebrow reveal">TRINITY · Библия визуального сериала</div>
+  </footer>
+
+</div>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.reveal, .motif').forEach(el => observer.observe(el));
+</script>
+
+<script src="assets/logo.js"></script>
+<script src="assets/stairs.js"></script>
+<script src="assets/shell.js"></script>
+<script src="assets/box.js"></script>
+<script>
+  document.querySelectorAll('img[data-var]').forEach(img => {
+    const v = window[img.getAttribute('data-var')];
+    if (v) img.src = v;
+  });
+</script>
+</body>
+</html>
