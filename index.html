@@ -283,7 +283,7 @@
 <body>
 
 <div class="hero">
-  <img src="" data-var="IMG_LOGO" alt="TRINITY Concept">
+  <img src="images/logo.jpg" alt="TRINITY Concept">
   <div class="hero-caption wrap">
     <div class="eyebrow reveal">Библия визуального сериала</div>
     <h1 class="reveal">Украшение рождается из путешествия задолго до того, как становится вещью</h1>
@@ -326,7 +326,7 @@
 <section style="padding-top:0;">
   <div class="wrap">
     <div class="bleed reveal">
-      <img src="" data-var="IMG_STAIRS" alt="Свет, движение, путь">
+      <img src="images/stairs.jpg" alt="Свет, движение, путь">
     </div>
     <div class="bleed-caption">Свет ведёт героиню вперёд — она ещё не знает, к чему приведёт эта лестница</div>
   </div>
@@ -363,7 +363,7 @@
       <p class="lead">Основа визуального языка — воздух, тишина, натуральный свет, крупные планы, движение воды, ветер, фактура кожи, руки, детали камня, дыхание, долгие паузы.</p>
       <p>Камни становятся единственными насыщенными цветовыми акцентами на фоне спокойной, приглушённой палитры.</p>
       <div class="visual-code-media">
-        <img src="" data-var="IMG_SHELL" alt="Камень как единственный цветовой акцент">
+        <img src="images/shell.jpg" alt="Камень как единственный цветовой акцент">
       </div>
     </div>
 
@@ -472,7 +472,7 @@
       </div>
 
       <div class="format-card with-media reveal from-right">
-        <img src="" data-var="IMG_BOX" alt="Рождение украшения">
+        <img src="images/box.jpg" alt="Рождение украшения">
         <div class="format-body">
           <div class="format-name">Рождение украшения</div>
           <div class="format-desc">Путь от первого найденного минерала до готового изделия, показанный так же бережно, как духовная практика.</div>
@@ -562,15 +562,5 @@
   document.querySelectorAll('.reveal, .motif').forEach(el => observer.observe(el));
 </script>
 
-<script src="assets/logo.js"></script>
-<script src="assets/stairs.js"></script>
-<script src="assets/shell.js"></script>
-<script src="assets/box.js"></script>
-<script>
-  document.querySelectorAll('img[data-var]').forEach(img => {
-    const v = window[img.getAttribute('data-var')];
-    if (v) img.src = v;
-  });
-</script>
 </body>
 </html>
